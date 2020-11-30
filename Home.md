@@ -15,6 +15,7 @@ Dreamland fork 自 [Homeland](https://github.com/ruby-china/homeland)，我们�
 # 开发引导
 
 - [Homeland contribute guide](https://github.com/ruby-china/homeland/blob/master/CONTRIBUTE.md)
+- [ROR get started](https://guides.rubyonrails.org/getting_started.html)
 - [如何快速正确的安装 Ruby, Rails 运行环境](https://ruby-china.org/wiki/install_ruby_guide)
 
 # 代码规范
